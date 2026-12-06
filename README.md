@@ -55,20 +55,6 @@
 | [**Explainable AI for Diabetic Retinopathy Screening**](https://github.com/KoushalVaswani/SIH) | Team project (SIH) for explainable DR screening aimed at rural India | `Python` `Deep Learning` `XAI` |
 | [**CodeAlpha ML Internship Tasks**](https://github.com/KoushalVaswani/CodeAlpha-HandwriteenCharacterRecognition) | Credit scoring, handwritten character recognition, and disease prediction | `Python` `scikit-learn` |
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
 
 ## 🎓 Certifications
 
