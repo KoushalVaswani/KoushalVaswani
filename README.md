@@ -49,11 +49,11 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Hindi Sentiment Analysis**](https://github.com/YOUR_USERNAME/REPO_NAME) | Deployed RNN model for Hindi text sentiment, using LSTM with attention | `Python` `TensorFlow/Keras` `NLP` |
-| [**ModelForge**](https://github.com/YOUR_USERNAME/REPO_NAME) | Classical ML tool that preprocesses your data and suggests the best-fit model | `Python` `scikit-learn` `Pandas` |
-| [**Neural Network from Scratch**](https://github.com/YOUR_USERNAME/REPO_NAME) | NumPy-only neural network with Adam optimizer and per-layer activations, plus an interactive Streamlit UI | `NumPy` `Streamlit` |
-| [**Explainable AI for Diabetic Retinopathy Screening**](https://github.com/YOUR_USERNAME/REPO_NAME) | Team project (SIH) for explainable DR screening aimed at rural India | `Python` `Deep Learning` `XAI` |
-| [**CodeAlpha ML Internship Tasks**](https://github.com/YOUR_USERNAME/REPO_NAME) | Credit scoring, handwritten character recognition, and disease prediction | `Python` `scikit-learn` |
+| [**Emotion Classification NLP**](https://github.com/KoushalVaswani/Emotion-Classification-NLP) | Deployed RNN model for Hindi text sentiment, using LSTM with attention | `Python` `TensorFlow/Keras` `NLP` |
+| [**ModelForge**](https://github.com/KoushalVaswani/ModelForge) | Classical ML tool that preprocesses your data and suggests the best-fit model | `Python` `scikit-learn` `Pandas` |
+| [**Neural Network from Scratch**](https://github.com/KoushalVaswani/NN-From-Scratch) | NumPy-only neural network with Adam optimizer and per-layer activations, plus an interactive Streamlit UI | `NumPy` `Streamlit` |
+| [**Explainable AI for Diabetic Retinopathy Screening**](https://github.com/KoushalVaswani/SIH) | Team project (SIH) for explainable DR screening aimed at rural India | `Python` `Deep Learning` `XAI` |
+| [**CodeAlpha ML Internship Tasks**](https://github.com/KoushalVaswani/CodeAlpha-HandwriteenCharacterRecognition) | Credit scoring, handwritten character recognition, and disease prediction | `Python` `scikit-learn` |
 
 ---
 
